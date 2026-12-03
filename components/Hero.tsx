@@ -12,7 +12,7 @@ const socials = [
   { h: "https://www.instagram.com/rafsan_zaman_abir", I: InstagramIcon, l: "Instagram" },
   { h: "mailto:rafsan.zaman.pro@gmail.com", I: MailIcon, l: "Email" },
 ];
-
+//
 const skills = [
   "Cinematic Aerials",
   "Restaurant Films",
