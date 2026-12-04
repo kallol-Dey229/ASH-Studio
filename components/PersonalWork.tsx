@@ -12,7 +12,7 @@ const poster = (id: string, w = 1280) =>
   `https://image.mux.com/${id}/thumbnail.jpg?time=2&width=${w}`;
 
 const pad = (n: number) => String(n).padStart(2, "0");
-
+//
 export default function PersonalWork() {
   const [filter, setFilter] = useState<string>("All");
   const [active, setActive] = useState(0);
