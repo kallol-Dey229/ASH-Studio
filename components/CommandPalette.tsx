@@ -20,7 +20,7 @@ export default function CommandPalette() {
     { label: "Go to Restaurant work", hint: "Section", run: () => go("restaurants") },
     { label: "Go to Personal work", hint: "Section", run: () => go("personal-work") },
     { label: "Go to Before / After", hint: "Section", run: () => go("before-after") },
-    { label: "Go to Education", hint: "Section", run: () => go("education") },
+    // { label: "Go to Education", hint: "Section", run: () => go("education") },
     { label: "Go to Contact", hint: "Section", run: () => go("contact") },
     { label: "Toggle light / dark theme", hint: "Action", run: () => window.dispatchEvent(new Event("toggle-theme")) },
     { label: "Send me an email", hint: "Action", run: () => (window.location.href = "mailto:rafsan.zaman.pro@gmail.com") },
