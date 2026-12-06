@@ -11,7 +11,7 @@ const links = [
   { href: "https://www.instagram.com/rafsan_zaman_abir", I: InstagramIcon, label: "Instagram", text: "@ASH_Studio", ext: true },
   { href: "https://www.facebook.com/share/1NESxLrUj2/?mibextid=wwXIfr", I: FacebookIcon, label: "Facebook", text: "Facebook profile", ext: true },
 ];
-//
+
 const projectTypes = [
   "Restaurant film",
   "Aerial shoot",
