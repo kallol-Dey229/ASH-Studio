@@ -5,7 +5,7 @@ export default function Typewriter({ words }: { words: string[] }) {
   const [i, setI] = useState(0);
   const [text, setText] = useState("");
   const [deleting, setDeleting] = useState(false);
-//
+
   useEffect(() => {
     const word = words[i % words.length];
     const t = setTimeout(() => {
