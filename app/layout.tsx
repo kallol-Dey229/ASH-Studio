@@ -7,11 +7,18 @@ const body = Inter({ subsets: ["latin"], variable: "--font-body" });
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
+  // Change this to your live URL if you're no longer on Vercel
+  // (e.g. your Cloudflare workers.dev URL or custom domain)
   metadataBase: new URL("https://ash-studio-one.vercel.app"),
   title: "ASH Studio",
   description:
     "Portfolio of ASH Studio, a Professional Video Editor & Cinematography production",
   keywords: ["ASH Studio", "Video Editor", "Cinematographer", "Portfolio"],
+  icons: {
+    icon: "/images/ash-logo-1.jpeg",
+    shortcut: "/images/ash-logo-1.jpeg",
+    apple: "/images/ash-logo-1.jpeg",
+  },
   openGraph: {
     title: "ASH Studio",
     description:
