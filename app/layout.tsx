@@ -7,10 +7,34 @@ const body = Inter({ subsets: ["latin"], variable: "--font-body" });
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://ash-studio-one.vercel.app"),
   title: "ASH Studio",
   description:
     "Portfolio of ASH Studio, a Professional Video Editor & Cinematography production",
   keywords: ["ASH Studio", "Video Editor", "Cinematographer", "Portfolio"],
+  openGraph: {
+    title: "ASH Studio",
+    description:
+      "Portfolio of ASH Studio, a Professional Video Editor & Cinematography production",
+    url: "/",
+    siteName: "ASH Studio",
+    type: "website",
+    images: [
+      {
+        url: "/images/ash-logo-1.jpeg",
+        width: 1200,
+        height: 630,
+        alt: "ASH Studio",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ASH Studio",
+    description:
+      "Portfolio of ASH Studio, a Professional Video Editor & Cinematography production",
+    images: ["/images/ash-logo-1.jpeg"],
+  },
 };
 
 const themeScript = `
