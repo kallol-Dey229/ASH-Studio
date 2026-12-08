@@ -39,6 +39,16 @@ export const restaurantVideos: RestaurantVideo[] = [
   },
   
   {
+    title: "Atmospheric Flow | 360° FPV Cinematography",
+    client: "TRIZZA",
+    category: "Restaurant film",
+    playbackId: "WxysJgrfnh7L5T8cNtCcgRpLSWqP3TVDkaW4DDS401Cs",
+    ratio: "9/16",
+    year: "2026",
+    tags: ["Avata 360", "FPV"],
+  },
+
+  {
     title: "360° FPV Walkthrough",
     client: "AL SHAM",
     category: "Restaurant film",
