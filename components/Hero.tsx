@@ -130,7 +130,7 @@ export default function Hero() {
               style={{ background: "var(--bg2)", borderColor: "var(--border)" }}
             >
               <Image
-                src="/images/ash.jpeg"
+                src="/images/ash-logo.jpeg"
                 alt="Portrait of ASH Studio"
                 width={900}
                 height={1200}
