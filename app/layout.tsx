@@ -15,9 +15,9 @@ export const metadata: Metadata = {
     "Portfolio of ASH Studio, a Professional Video Editor & Cinematography production",
   keywords: ["ASH Studio", "Video Editor", "Cinematographer", "Portfolio"],
   icons: {
-    icon: "/images/ash-logo-1.jpeg",
-    shortcut: "/images/ash-logo-1.jpeg",
-    apple: "/images/ash-logo-1.jpeg",
+    icon: "/images/ash-logo-2.jpeg",
+    shortcut: "/images/ash-logo-2.jpeg",
+    apple: "/images/ash-logo-2.jpeg",
   },
   openGraph: {
     title: "ASH Studio",
