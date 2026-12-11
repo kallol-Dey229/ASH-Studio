@@ -11,7 +11,7 @@ export type PersonalVideo = {
   notes?: string[];         // short bullets: the idea, the shot, the edit
   tags?: string[];
 };
-//
+
 export const personalVideos: PersonalVideo[] = [
   {
     title: "Kala Kendra",
