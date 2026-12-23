@@ -9,7 +9,7 @@ import PersonalWork from "@/components/PersonalWork";
 import BeforeAfter from "@/components/Beforeafter";
 import OtherWork from "@/components/OtherWork";
 
-
+//
 export default function Home() {
   return (
     <main className="overflow-x-clip">
